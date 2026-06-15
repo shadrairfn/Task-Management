@@ -25,6 +25,36 @@
 
 [Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
 
+## Pola Arsitektur & Desain (Architectural & Design Patterns)
+
+Proyek ini dibangun menggunakan **NestJS** dan **Prisma ORM**, yang menerapkan beberapa pola desain (design patterns) standar industri untuk memastikan kode modular, mudah diuji (testable), aman, dan mudah dipelihara (scalable). Berikut adalah penjelasan mengapa pola-pola tersebut digunakan:
+
+### 1. Modular Architecture (Modul)
+Aplikasi dibagi menjadi modul-modul independen seperti `AuthModule`, `TasksModule`, dan `PrismaModule`.
+- **Mengapa?** Modul membatasi ruang lingkup (encapsulation) fitur. Setiap modul mengelompokkan pengontrol (controllers), penyedia layanan (providers/services), dan dependency lainnya yang saling terkait. Ini mencegah penumpukan kode dalam satu file besar dan mempermudah kerja tim paralel.
+
+### 2. Controller-Service Pattern (Separation of Concerns)
+Pemisahan tanggung jawab secara jelas antara penanganan permintaan HTTP dan logika bisnis:
+- **Controller** (`tasks.controller.ts`, `auth.controller.ts`): Bertanggung jawab menerima request, melakukan pemetaan URL/HTTP method, serta mengembalikan response HTTP.
+- **Service** (`tasks.service.ts`, `auth.service.ts`): Menyimpan logika bisnis inti dan berinteraksi dengan database melalui Prisma.
+- **Mengapa?** Mencegah controller menjadi terlalu gemuk (*fat controllers*). Dengan memisahkan logika bisnis ke dalam service, kita dapat menggunakan kembali logika tersebut di tempat lain dan mempermudah penulisan unit test.
+
+### 3. Dependency Injection (DI) & Inversion of Control (IoC)
+NestJS menggunakan DI container untuk mengelola instansiasi class. Sebagai contoh, `PrismaService` diinjeksikan ke dalam `TasksService` melalui constructor.
+- **Mengapa?** DI mengurangi ketergantungan antar-class secara langsung (decoupling). Ini memudahkan kita untuk melakukan mocking (simulasi) database/service lain saat menulis pengujian otomatis (automated testing).
+
+### 4. Data Transfer Object (DTO) & Validation
+Menggunakan DTO (`CreateTaskDto`, `UpdateTaskDto`, dll.) bersama dengan `class-validator`.
+- **Mengapa?** Menjamin bahwa data yang masuk ke server memiliki struktur dan tipe data yang valid sebelum diproses oleh logika bisnis. Ini bertindak sebagai gerbang keamanan pertama aplikasi.
+
+### 5. Data Access Layer / ORM (Prisma)
+Prisma digunakan sebagai ORM untuk berinteraksi dengan database SQLite.
+- **Mengapa?** Memberikan keamanan tipe data penuh (*type-safety*) yang terintegrasi dengan TypeScript. Prisma meminimalkan penulisan query SQL manual yang rawan terhadap serangan *SQL Injection*, serta mempercepat proses pengembangan dengan fitur migrasi otomatis.
+
+### 6. Strategy & Guard Pattern (Security)
+Menggunakan `JwtAuthGuard` dan `JwtStrategy` untuk memproteksi endpoint.
+- **Mengapa?** Memisahkan logika autentikasi dan otorisasi dari logika bisnis utama. Guard bertindak sebagai middleware yang memfilter request sebelum mencapai controller, memastikan hanya user terautentikasi yang dapat mengakses resource mereka sendiri.
+
 ## Project setup
 
 ```bash
@@ -56,43 +86,3 @@ $ npm run test:e2e
 # test coverage
 $ npm run test:cov
 ```
-
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
-
-```bash
-$ npm install -g @nestjs/mau
-$ mau deploy
-```
-
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
-
-## Resources
-
-Check out a few resources that may come in handy when working with NestJS:
-
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
-
-## Support
-
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
-
-## Stay in touch
-
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
-
-## License
-
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
