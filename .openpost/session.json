@@ -1,0 +1,545 @@
+{
+  "tabs": [
+    {
+      "id": "17815444193389plu",
+      "tabKind": "request",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/register",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true,
+      "inheritScripts": false,
+      "preRequestScript": "",
+      "testScript": "",
+      "testRules": [],
+      "setVariables": [],
+      "activeTab": "body",
+      "responseTab": "body",
+      "sourceRequestId": null,
+      "sourceCollectionId": null,
+      "sourceFolderPath": null,
+      "sourceScope": "local",
+      "proxyId": null,
+      "certificateConfig": null,
+      "inheritCertificate": false,
+      "response": {
+        "status": 201,
+        "statusText": "Created",
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "77",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Mon, 15 Jun 2026 17:43:11 GMT",
+          "etag": "W/\"4d-bsc3jIbMi137vMdyY6FDfKhc0QA\"",
+          "keep-alive": "timeout=5",
+          "x-powered-by": "Express"
+        },
+        "body": "{\"id\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"email\":\"shadrairfan@gmail.com\"}",
+        "time": 315,
+        "size": 77,
+        "actualRequest": {
+          "method": "POST",
+          "url": "http://localhost:3000/auth/register",
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json"
+          },
+          "body": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}",
+          "protocol": "HTTP/1.1",
+          "certificateNames": "System Trust Store"
+        },
+        "cookies": [],
+        "timingPhases": [
+          {
+            "name": "Environment",
+            "duration": 1
+          },
+          {
+            "name": "Auth",
+            "duration": 0
+          },
+          {
+            "name": "HTTP Request",
+            "duration": 315
+          },
+          {
+            "name": "Post-processing",
+            "duration": 0
+          }
+        ]
+      },
+      "error": null,
+      "loading": false,
+      "wsConnected": false,
+      "wsUrl": null,
+      "wsMessages": [],
+      "grpcConnected": false,
+      "grpcStreaming": false,
+      "grpcMessages": [],
+      "grpcConfig": null,
+      "groupId": null,
+      "mcpDescription": "",
+      "mcpInputSchema": "",
+      "collectionId": null,
+      "folderId": null,
+      "folderPath": null,
+      "editorScope": "local"
+    },
+    {
+      "id": "17815445617869w82",
+      "tabKind": "request",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/login",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true,
+      "inheritScripts": false,
+      "preRequestScript": "",
+      "testScript": "",
+      "testRules": [],
+      "setVariables": [],
+      "activeTab": "body",
+      "responseTab": "body",
+      "sourceRequestId": null,
+      "sourceCollectionId": null,
+      "sourceFolderPath": null,
+      "sourceScope": "local",
+      "proxyId": null,
+      "certificateConfig": null,
+      "inheritCertificate": false,
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "250",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Mon, 15 Jun 2026 17:43:17 GMT",
+          "etag": "W/\"fa-L8yA9LXqcJeR0mPq8QEZMqCHHCA\"",
+          "keep-alive": "timeout=5",
+          "x-powered-by": "Express"
+        },
+        "body": "{\"access_token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q\"}",
+        "time": 108,
+        "size": 250,
+        "actualRequest": {
+          "method": "POST",
+          "url": "http://localhost:3000/auth/login",
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json"
+          },
+          "body": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}",
+          "protocol": "HTTP/1.1",
+          "certificateNames": "System Trust Store"
+        },
+        "cookies": [],
+        "timingPhases": [
+          {
+            "name": "Environment",
+            "duration": 1
+          },
+          {
+            "name": "Auth",
+            "duration": 0
+          },
+          {
+            "name": "HTTP Request",
+            "duration": 108
+          },
+          {
+            "name": "Post-processing",
+            "duration": 0
+          }
+        ]
+      },
+      "error": null,
+      "loading": false,
+      "wsConnected": false,
+      "wsUrl": null,
+      "wsMessages": [],
+      "grpcConnected": false,
+      "grpcStreaming": false,
+      "grpcMessages": [],
+      "grpcConfig": null,
+      "groupId": null,
+      "mcpDescription": "",
+      "mcpInputSchema": "",
+      "collectionId": null,
+      "folderId": null,
+      "folderPath": null,
+      "editorScope": "local"
+    },
+    {
+      "id": "1781544602661sxhk",
+      "tabKind": "request",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"title\":\"Good Night\",\n\"description\":\"Hello Semuanya\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+        }
+      },
+      "inheritAuth": true,
+      "inheritScripts": false,
+      "preRequestScript": "",
+      "testScript": "",
+      "testRules": [],
+      "setVariables": [],
+      "activeTab": "auth",
+      "responseTab": "body",
+      "sourceRequestId": null,
+      "sourceCollectionId": null,
+      "sourceFolderPath": null,
+      "sourceScope": "local",
+      "proxyId": null,
+      "certificateConfig": null,
+      "inheritCertificate": false,
+      "response": {
+        "status": 201,
+        "statusText": "Created",
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "239",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Mon, 15 Jun 2026 17:44:15 GMT",
+          "etag": "W/\"ef-2sjcH3k97ScKykaPIZglb1BJrJg\"",
+          "keep-alive": "timeout=5",
+          "x-powered-by": "Express"
+        },
+        "body": "{\"id\":\"b0b7aa54-67d3-4e00-955c-6371bcba555b\",\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"createdAt\":\"2026-06-15T17:44:15.626Z\",\"updatedAt\":\"2026-06-15T17:44:15.626Z\"}",
+        "time": 35,
+        "size": 239,
+        "actualRequest": {
+          "method": "POST",
+          "url": "http://localhost:3000/tasks/",
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+          },
+          "body": "{\n\"title\":\"Good Night\",\n\"description\":\"Hello Semuanya\"\n}",
+          "protocol": "HTTP/1.1",
+          "certificateNames": "System Trust Store"
+        },
+        "cookies": [],
+        "timingPhases": [
+          {
+            "name": "Environment",
+            "duration": 1
+          },
+          {
+            "name": "Auth",
+            "duration": 0
+          },
+          {
+            "name": "HTTP Request",
+            "duration": 35
+          },
+          {
+            "name": "Post-processing",
+            "duration": 0
+          }
+        ]
+      },
+      "error": null,
+      "loading": false,
+      "wsConnected": false,
+      "wsUrl": null,
+      "wsMessages": [],
+      "grpcConnected": false,
+      "grpcStreaming": false,
+      "grpcMessages": [],
+      "grpcConfig": null,
+      "groupId": null,
+      "mcpDescription": "",
+      "mcpInputSchema": "",
+      "collectionId": null,
+      "folderId": null,
+      "folderPath": null,
+      "editorScope": "local"
+    },
+    {
+      "id": "1781544737261xn9p",
+      "tabKind": "request",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+        }
+      },
+      "inheritAuth": true,
+      "inheritScripts": false,
+      "preRequestScript": "",
+      "testScript": "",
+      "testRules": [],
+      "setVariables": [],
+      "activeTab": "auth",
+      "responseTab": "body",
+      "sourceRequestId": null,
+      "sourceCollectionId": null,
+      "sourceFolderPath": null,
+      "sourceScope": "local",
+      "proxyId": null,
+      "certificateConfig": null,
+      "inheritCertificate": false,
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "241",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Mon, 15 Jun 2026 17:44:20 GMT",
+          "etag": "W/\"f1-JEXmKC4PMiOCI4CGdefl/DsiiFE\"",
+          "keep-alive": "timeout=5",
+          "x-powered-by": "Express"
+        },
+        "body": "[{\"id\":\"b0b7aa54-67d3-4e00-955c-6371bcba555b\",\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"createdAt\":\"2026-06-15T17:44:15.626Z\",\"updatedAt\":\"2026-06-15T17:44:15.626Z\"}]",
+        "time": 14,
+        "size": 241,
+        "actualRequest": {
+          "method": "GET",
+          "url": "http://localhost:3000/tasks/",
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+          },
+          "body": null,
+          "protocol": "HTTP/1.1",
+          "certificateNames": "System Trust Store"
+        },
+        "cookies": [],
+        "timingPhases": [
+          {
+            "name": "Environment",
+            "duration": 1
+          },
+          {
+            "name": "Auth",
+            "duration": 0
+          },
+          {
+            "name": "HTTP Request",
+            "duration": 14
+          },
+          {
+            "name": "Post-processing",
+            "duration": 0
+          }
+        ]
+      },
+      "error": null,
+      "loading": false,
+      "wsConnected": false,
+      "wsUrl": null,
+      "wsMessages": [],
+      "grpcConnected": false,
+      "grpcStreaming": false,
+      "grpcMessages": [],
+      "grpcConfig": null,
+      "groupId": null,
+      "mcpDescription": "",
+      "mcpInputSchema": "",
+      "collectionId": null,
+      "folderId": null,
+      "folderPath": null,
+      "editorScope": "local"
+    },
+    {
+      "id": "1781544761501crfs",
+      "tabKind": "request",
+      "name": "New Request",
+      "method": "PATCH",
+      "url": "http://localhost:3000/tasks/b0b7aa54-67d3-4e00-955c-6371bcba555b",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"status\":\"IN_PROGRESS\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+        }
+      },
+      "inheritAuth": true,
+      "inheritScripts": false,
+      "preRequestScript": "",
+      "testScript": "",
+      "testRules": [],
+      "setVariables": [],
+      "activeTab": "body",
+      "responseTab": "body",
+      "sourceRequestId": null,
+      "sourceCollectionId": null,
+      "sourceFolderPath": null,
+      "sourceScope": "local",
+      "proxyId": null,
+      "certificateConfig": null,
+      "inheritCertificate": false,
+      "response": {
+        "status": 200,
+        "statusText": "OK",
+        "headers": {
+          "connection": "keep-alive",
+          "content-length": "246",
+          "content-type": "application/json; charset=utf-8",
+          "date": "Mon, 15 Jun 2026 17:44:36 GMT",
+          "etag": "W/\"f6-mm36NZ4/bxWk73lLOzG14u1Ppnc\"",
+          "keep-alive": "timeout=5",
+          "x-powered-by": "Express"
+        },
+        "body": "{\"id\":\"b0b7aa54-67d3-4e00-955c-6371bcba555b\",\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"IN_PROGRESS\",\"userId\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"createdAt\":\"2026-06-15T17:44:15.626Z\",\"updatedAt\":\"2026-06-15T17:44:36.013Z\"}",
+        "time": 49,
+        "size": 246,
+        "actualRequest": {
+          "method": "PATCH",
+          "url": "http://localhost:3000/tasks/b0b7aa54-67d3-4e00-955c-6371bcba555b",
+          "headers": {
+            "Accept": "application/json",
+            "Content-Type": "application/json",
+            "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+          },
+          "body": "{\n\"status\":\"IN_PROGRESS\"\n}",
+          "protocol": "HTTP/1.1",
+          "certificateNames": "System Trust Store"
+        },
+        "cookies": [],
+        "timingPhases": [
+          {
+            "name": "Environment",
+            "duration": 1
+          },
+          {
+            "name": "Auth",
+            "duration": 0
+          },
+          {
+            "name": "HTTP Request",
+            "duration": 49
+          },
+          {
+            "name": "Post-processing",
+            "duration": 0
+          }
+        ]
+      },
+      "error": null,
+      "loading": false,
+      "wsConnected": false,
+      "wsUrl": null,
+      "wsMessages": [],
+      "grpcConnected": false,
+      "grpcStreaming": false,
+      "grpcMessages": [],
+      "grpcConfig": null,
+      "groupId": null,
+      "mcpDescription": "",
+      "mcpInputSchema": "",
+      "collectionId": null,
+      "folderId": null,
+      "folderPath": null,
+      "editorScope": "local"
+    }
+  ],
+  "groups": [],
+  "activeTabId": "1781544761501crfs",
+  "currentView": "requests",
+  "sidebarTab": "collections",
+  "sidebarCollapsed": true,
+  "responseTab": "body",
+  "layoutMode": "horizontal",
+  "splitRatio": 0.5,
+  "horizontalSplitRatio": 0.5,
+  "selectedMockServerId": null
+}

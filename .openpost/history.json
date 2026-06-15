@@ -1,0 +1,999 @@
+[
+  {
+    "id": "1781544423375",
+    "timestamp": 1781544423375,
+    "request": {
+      "id": "1781544423346",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost:3000",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "12",
+        "content-type": "text/html; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:27:03 GMT",
+        "etag": "W/\"c-Lve95gjOVATpfV8EL5X4nxwjKHE\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "Hello World!",
+      "time": 25,
+      "size": 12,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544512516",
+    "timestamp": 1781544512516,
+    "request": {
+      "id": "1781544512160",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/register",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfn@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 201,
+      "statusText": "Created",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "39",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:28:32 GMT",
+        "etag": "W/\"27-B/D9euucXiZggZ/oOqHgewLw0XI\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":1,\"email\":\"shadrairfn@gmail.com\"}",
+      "time": 356,
+      "size": 39,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544596985",
+    "timestamp": 1781544596985,
+    "request": {
+      "id": "1781544596863",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/login",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfn@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "199",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:29:56 GMT",
+        "etag": "W/\"c7-Vd2dcf26PamEH2CW9LPjMoORh3Y\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"access_token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoic2hhZHJhaXJmbkBnbWFpbC5jb20iLCJpYXQiOjE3ODE1NDQ1OTYsImV4cCI6MTc4MTU0ODE5Nn0.mUM8p4jd7BHHU-NzRZ7KvJc4U-7awkUe9kXlv9emjZ8\"}",
+      "time": 119,
+      "size": 199,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544668819",
+    "timestamp": 1781544668819,
+    "request": {
+      "id": "1781544668780",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoic2hhZHJhaXJmbkBnbWFpbC5jb20iLCJpYXQiOjE3ODE1NDQ1OTYsImV4cCI6MTc4MTU0ODE5Nn0.mUM8p4jd7BHHU-NzRZ7KvJc4U-7awkUe9kXlv9emjZ8",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"title\":\"Good Morning\",\n\"description\":\"Hello Semuanya\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjEsImVtYWlsIjoic2hhZHJhaXJmbkBnbWFpbC5jb20iLCJpYXQiOjE3ODE1NDQ1OTYsImV4cCI6MTc4MTU0ODE5Nn0.mUM8p4jd7BHHU-NzRZ7KvJc4U-7awkUe9kXlv9emjZ8"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 201,
+      "statusText": "Created",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "167",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:31:08 GMT",
+        "etag": "W/\"a7-TjncwcvB4mYuQ30wW/wsaYoBV1A\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":1,\"title\":\"Good Morning\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":1,\"createdAt\":\"2026-06-15T17:31:08.800Z\",\"updatedAt\":\"2026-06-15T17:31:08.800Z\"}",
+      "time": 36,
+      "size": 167,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544716455",
+    "timestamp": 1781544716455,
+    "request": {
+      "id": "1781544716322",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/register",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 201,
+      "statusText": "Created",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "40",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:31:56 GMT",
+        "etag": "W/\"28-JejhdydfHCor4Xpu04gKfzvvJm8\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":2,\"email\":\"shadrairfan@gmail.com\"}",
+      "time": 131,
+      "size": 40,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544720980",
+    "timestamp": 1781544720980,
+    "request": {
+      "id": "1781544720874",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/login",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "200",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:32:00 GMT",
+        "etag": "W/\"c8-w/TMdIlTKfrfQYHvAvt1V3DMLPc\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"access_token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4\"}",
+      "time": 103,
+      "size": 200,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544733068",
+    "timestamp": 1781544733068,
+    "request": {
+      "id": "1781544733032",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"title\":\"Good Night\",\n\"description\":\"Hello Semuanya\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 201,
+      "statusText": "Created",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "165",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:32:13 GMT",
+        "etag": "W/\"a5-/RT91qmSsXWZ22xnni+PDL4bqIo\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":2,\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":2,\"createdAt\":\"2026-06-15T17:32:13.041Z\",\"updatedAt\":\"2026-06-15T17:32:13.041Z\"}",
+      "time": 34,
+      "size": 165,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544748611",
+    "timestamp": 1781544748611,
+    "request": {
+      "id": "1781544748593",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "167",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:32:28 GMT",
+        "etag": "W/\"a7-t+6BcDF1gdyNgHg567iuwStvaBw\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "[{\"id\":2,\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":2,\"createdAt\":\"2026-06-15T17:32:13.041Z\",\"updatedAt\":\"2026-06-15T17:32:13.041Z\"}]",
+      "time": 16,
+      "size": 167,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544804863",
+    "timestamp": 1781544804863,
+    "request": {
+      "id": "1781544804812",
+      "name": "New Request",
+      "method": "PATCH",
+      "url": "http://localhost:3000/tasks/2",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"status\":\"IN_PROGRESS\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "172",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:33:24 GMT",
+        "etag": "W/\"ac-beRVx2lkLawCAWVYvlXFCmAog+g\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":2,\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"IN_PROGRESS\",\"userId\":2,\"createdAt\":\"2026-06-15T17:32:13.041Z\",\"updatedAt\":\"2026-06-15T17:33:24.831Z\"}",
+      "time": 49,
+      "size": 172,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781544844718",
+    "timestamp": 1781544844718,
+    "request": {
+      "id": "1781544844704",
+      "name": "New Request",
+      "method": "PATCH",
+      "url": "http://localhost:3000/tasks/1",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"status\":\"IN_PROGRESS\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 404,
+      "statusText": "Not Found",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "75",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:34:04 GMT",
+        "etag": "W/\"4b-FBFk0GQRW2qfvZMizt+EhU2PQqk\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"message\":\"Task with ID 1 not found\",\"error\":\"Not Found\",\"statusCode\":404}",
+      "time": 11,
+      "size": 75,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545210576",
+    "timestamp": 1781545210576,
+    "request": {
+      "id": "1781545210331",
+      "name": "New Request",
+      "method": "PATCH",
+      "url": "http://localhost:3000/tasks/1",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"status\":\"IN_PROGRESS\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 404,
+      "statusText": "Not Found",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "75",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:40:10 GMT",
+        "etag": "W/\"4b-FBFk0GQRW2qfvZMizt+EhU2PQqk\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"message\":\"Task with ID 1 not found\",\"error\":\"Not Found\",\"statusCode\":404}",
+      "time": 242,
+      "size": 75,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545213515",
+    "timestamp": 1781545213515,
+    "request": {
+      "id": "1781545213460",
+      "name": "New Request",
+      "method": "PATCH",
+      "url": "http://localhost:3000/tasks/2",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"status\":\"IN_PROGRESS\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "172",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:40:13 GMT",
+        "etag": "W/\"ac-vBn02xVFwbQ2W7rQ5xsNUZq5mek\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":2,\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"IN_PROGRESS\",\"userId\":2,\"createdAt\":\"2026-06-15T17:32:13.041Z\",\"updatedAt\":\"2026-06-15T17:40:13.492Z\"}",
+      "time": 53,
+      "size": 172,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545341672",
+    "timestamp": 1781545341672,
+    "request": {
+      "id": "1781545341347",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/register",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 500,
+      "statusText": "Internal Server Error",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "52",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:42:21 GMT",
+        "etag": "W/\"34-rlKccw1E+/fV8niQk4oFitDfPro\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"statusCode\":500,\"message\":\"Internal server error\"}",
+      "time": 322,
+      "size": 52,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545391629",
+    "timestamp": 1781545391629,
+    "request": {
+      "id": "1781545391311",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/register",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 201,
+      "statusText": "Created",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "77",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:43:11 GMT",
+        "etag": "W/\"4d-bsc3jIbMi137vMdyY6FDfKhc0QA\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"email\":\"shadrairfan@gmail.com\"}",
+      "time": 315,
+      "size": 77,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545397915",
+    "timestamp": 1781545397915,
+    "request": {
+      "id": "1781545397806",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/auth/login",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"email\":\"shadrairfan@gmail.com\",\n\"password\":\"mamaapel7\"\n}"
+      },
+      "auth": {
+        "type": "none"
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "250",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:43:17 GMT",
+        "etag": "W/\"fa-L8yA9LXqcJeR0mPq8QEZMqCHHCA\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"access_token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q\"}",
+      "time": 108,
+      "size": 250,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545402965",
+    "timestamp": 1781545402965,
+    "request": {
+      "id": "1781545402936",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"title\":\"Good Night\",\n\"description\":\"Hello Semuanya\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOjIsImVtYWlsIjoic2hhZHJhaXJmYW5AZ21haWwuY29tIiwiaWF0IjoxNzgxNTQ0NzIwLCJleHAiOjE3ODE1NDgzMjB9.aOrawUzyzBFBblivmJcE_XrBVULfl8yoIn_hvI6QGo4"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 500,
+      "statusText": "Internal Server Error",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "52",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:43:22 GMT",
+        "etag": "W/\"34-rlKccw1E+/fV8niQk4oFitDfPro\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"statusCode\":500,\"message\":\"Internal server error\"}",
+      "time": 28,
+      "size": 52,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545455652",
+    "timestamp": 1781545455652,
+    "request": {
+      "id": "1781545455614",
+      "name": "New Request",
+      "method": "POST",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"title\":\"Good Night\",\n\"description\":\"Hello Semuanya\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 201,
+      "statusText": "Created",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "239",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:44:15 GMT",
+        "etag": "W/\"ef-2sjcH3k97ScKykaPIZglb1BJrJg\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":\"b0b7aa54-67d3-4e00-955c-6371bcba555b\",\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"createdAt\":\"2026-06-15T17:44:15.626Z\",\"updatedAt\":\"2026-06-15T17:44:15.626Z\"}",
+      "time": 35,
+      "size": 239,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545460821",
+    "timestamp": 1781545460821,
+    "request": {
+      "id": "1781545460804",
+      "name": "New Request",
+      "method": "GET",
+      "url": "http://localhost:3000/tasks/",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "none"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "241",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:44:20 GMT",
+        "etag": "W/\"f1-JEXmKC4PMiOCI4CGdefl/DsiiFE\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "[{\"id\":\"b0b7aa54-67d3-4e00-955c-6371bcba555b\",\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"TODO\",\"userId\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"createdAt\":\"2026-06-15T17:44:15.626Z\",\"updatedAt\":\"2026-06-15T17:44:15.626Z\"}]",
+      "time": 14,
+      "size": 241,
+      "cookies": []
+    }
+  },
+  {
+    "id": "1781545476043",
+    "timestamp": 1781545476043,
+    "request": {
+      "id": "1781545475991",
+      "name": "New Request",
+      "method": "PATCH",
+      "url": "http://localhost:3000/tasks/b0b7aa54-67d3-4e00-955c-6371bcba555b",
+      "params": [],
+      "headers": [
+        {
+          "key": "Accept",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/json",
+          "enabled": true
+        },
+        {
+          "key": "Authorization",
+          "value": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q",
+          "enabled": true
+        }
+      ],
+      "body": {
+        "type": "raw",
+        "raw": "{\n\"status\":\"IN_PROGRESS\"\n}"
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": {
+          "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmZDZjNWE5Ni05NWZlLTRjMmQtYjZjZS1lZTZhYjA0YjRmMzQiLCJlbWFpbCI6InNoYWRyYWlyZmFuQGdtYWlsLmNvbSIsImlhdCI6MTc4MTU0NTM5NywiZXhwIjoxNzgxNTQ4OTk3fQ.bpiLH6qKur5NCNPPj_cXUod0bbekmMLEFMyFhI9ak9Q"
+        }
+      },
+      "inheritAuth": true
+    },
+    "response": {
+      "status": 200,
+      "statusText": "OK",
+      "headers": {
+        "connection": "keep-alive",
+        "content-length": "246",
+        "content-type": "application/json; charset=utf-8",
+        "date": "Mon, 15 Jun 2026 17:44:36 GMT",
+        "etag": "W/\"f6-mm36NZ4/bxWk73lLOzG14u1Ppnc\"",
+        "keep-alive": "timeout=5",
+        "x-powered-by": "Express"
+      },
+      "body": "{\"id\":\"b0b7aa54-67d3-4e00-955c-6371bcba555b\",\"title\":\"Good Night\",\"description\":\"Hello Semuanya\",\"status\":\"IN_PROGRESS\",\"userId\":\"fd6c5a96-95fe-4c2d-b6ce-ee6ab04b4f34\",\"createdAt\":\"2026-06-15T17:44:15.626Z\",\"updatedAt\":\"2026-06-15T17:44:36.013Z\"}",
+      "time": 49,
+      "size": 246,
+      "cookies": []
+    }
+  }
+]
